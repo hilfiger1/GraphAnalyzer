@@ -1,0 +1,29 @@
+=== GRAPH ANALYZER ===
+Enter number of vertices: Enter edges (u v), one per line. Enter -1 -1 to finish:
+
+=== GRAPH ANALYSIS ===
+Graph (V=3):
+0: 1 2 
+1: 0 2 
+2: 1 0 
+
+1. BIPARTITE CHECK:
+✗ Graph is NOT BIPARTITE
+Odd cycle found: 1 2 
+
+2. MAXIMUM MATCHING:
+Graph is not bipartite. Maximum matching algorithm requires bipartite graph.
+
+3. CONNECTIVITY ANALYSIS:
+Number of connected components: 1
+Component 0: 0 1 2 
+
+4. CYCLE DETECTION:
+✓ Graph HAS CYCLE
+Simple cycle: 2 1 0 
+
+5. TREE CHECK:
+✗ Graph is NOT A TREE
+
+6. SHORTEST PATH:
+Enter start and end vertices for shortest path (0-2): Shortest path from 0 to 2: 0 -> 2 (length: 1)
